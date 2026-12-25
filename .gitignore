@@ -1,0 +1,35 @@
+# Secrets / local configuration
+.env
+.env.*
+!.env.example
+
+# Local state and databases
+bot_data.db
+bot_data.db-*
+*.sqlite
+*.sqlite3
+ctrader_connector/state/
+subscriptions*.json
+state*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output / logs
+*.ex5
+*.ex4
+*.log
+bin/
+obj/
+.vs/
+
+# Local Android build artifacts
+mobile/*.apk
+mobile/*-apk.zip
+app/build/
+app/.dart_tool/
+hs_err_pid*
+replay_pid*

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="guardrails_background">#FF05070D</color>
+    <color name="guardrails_surface">#FF0A0F1A</color>
+	<color name="ic_launcher_background">#070B13</color>
+</resources>
